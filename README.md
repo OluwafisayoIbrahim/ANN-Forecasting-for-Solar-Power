@@ -28,7 +28,7 @@ The objective was to explore the use of ANN-based prediction in renewable energy
 
 The research used measurements collected at Olabisi Onabanjo University, Ogun State, Nigeria, using solar panels and measurement instruments.
 
-The dataset contains 189 measurements collected over 21 days, with approximately nine observations recorded per day between 8:00 AM and 4:00 PM.
+The dataset contains 180 measurements collected over 20 days, with approximately nine observations recorded per day between 8:00 AM and 4:00 PM.
 
 The recorded variables include:
 
@@ -113,7 +113,7 @@ Consequently, the effective training and validation procedure was more complicat
 
 ### 4. Limited Dataset Size
 
-The study used 189 measurements from 21 days.
+The study used 180 measurements from 20 days.
 
 This provided a practical dataset for an undergraduate experiment but limited the ability to establish reliable generalisation across different seasons, weather conditions, and operating environments.
 
